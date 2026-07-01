@@ -660,7 +660,7 @@ export class World {
       dread: 0.7, melt: true, text: 'She played every evening. The house still remembers the tune.',
       parent: this.scene,
     });
-    this.addPainting(-15.1, 1.7, 2.5, -Math.PI / 2, 1.0, 1.3, 62, {
+    this.addPainting(-15.19, 1.7, 2.5, -Math.PI / 2, 1.0, 1.3, 62, {
       dread: 0.8, melt: true,
       text: 'A study of the music room. In the painting, the piano hangs from the ceiling.',
     });
