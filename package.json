@@ -1,0 +1,9 @@
+{
+  "name": "canvas-of-madness",
+  "version": "1.0.0",
+  "description": "A browser-based 3D first-person psychological horror game built with Three.js.",
+  "type": "module",
+  "scripts": {
+    "serve": "npx --yes http-server -p 8080 -c-1 ."
+  }
+}
